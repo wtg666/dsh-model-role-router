@@ -1,0 +1,7 @@
+# dsh-model-role-router bundle patch.
+# The row id is also the settings namespace the Model roles page edits.
+- insert:
+    - id: model-role-router
+      name: dsh-model-role-router
+      config:
+        rules: []

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model roles",
+    "description": "Bind each kind of task to a model and match keywords in a sidebar settings page. Turn on the switch in a conversation header and matching built-in subagent calls are automatically routed to the bound model; it is off by default. Agents can also route explicitly by type with delegate_task."
+  }
+}

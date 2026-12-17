@@ -1,0 +1,50 @@
+{
+  "name": "dsh-model-role-router",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Assign a model to each kind of task: delegate explicitly by type, or automatically route built-in subagent calls for a conversation with the header switch.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.2",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wtg666/dsh-model-role-router.git"
+  },
+  "homepage": "https://github.com/wtg666/dsh-model-role-router#readme",
+  "bugs": {
+    "url": "https://github.com/wtg666/dsh-model-role-router/issues"
+  }
+}
